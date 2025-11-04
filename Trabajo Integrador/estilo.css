@@ -1,0 +1,96 @@
+body {
+    background-color: rgb(54, 131, 164);
+    font-family:Arial, Helvetica, sans-serif;
+    margin: 10px;
+    border: 0px;
+  }
+  
+  .subtitulo {
+    text-align: center;
+    color:rgb(243, 26, 26) ;
+  }
+  
+  .products.container {
+    display:inline-block;
+    justify-content: center;
+    gap: 60px; 
+    flex-wrap: wrap;
+   margin: 5%;
+  }
+  
+  .product {
+    text-align: center;
+    width: 250px;
+    margin: 5%;
+  }
+  
+  img {
+    max-width: 100%;
+    border-radius: 30px;
+    outline: 20px groove rgba(185, 26, 243, 0.907);
+
+  }
+  
+  .titulo-planta {
+    margin-block-start: 30px;
+    margin-block-end: 40px;
+    font-weight: 100;
+    text-align: center;
+    color:chartreuse;
+  }
+  
+  .precio {
+    margin-top: 20px;
+    text-align: center;
+    font-family: cursive;
+    color:rgb(239, 208, 70);
+  }
+  
+  .btn-2 {
+    padding: 10px;
+    background-color: #ffa02c;
+    color: rgb(12, 12, 11);
+    text-decoration: none;
+    font-family:Arial, Helvetica, sans-serif;
+    display: block;
+    margin: 30px auto;
+    outline-style: dotted;
+    text-align:center;
+
+  }
+.piedepagina{
+  text-align: center;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
